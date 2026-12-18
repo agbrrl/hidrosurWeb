@@ -244,3 +244,27 @@ footer p {
   font-size: 0.85rem;
   opacity: 0.75;
 }
+/* Grilla especial para videos verticales (Shorts) */
+.grid-videos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.tarjeta-video {
+  width: 100%;
+  max-width: 340px;       /* Ancho ideal tipo celular para Shorts */
+  aspect-ratio: 9 / 16;   /* Proporción vertical exacta (se calcula solo el alto: ~604px) */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  background-color: #000;
+}
+
+.tarjeta-video iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
