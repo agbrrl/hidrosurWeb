@@ -191,7 +191,8 @@ footer a {
   display: block;
 }
 
-.tarjeta-foto video {
+.tarjeta-foto video,
+.tarjeta-foto iframe {
   width: 100%;
   max-height: 520px;     /* Evita que el video se haga demasiado alto en PC */
   aspect-ratio: 9 / 16;
@@ -241,4 +242,5 @@ footer p {
 .footer-legal {
   margin-top: 1rem;
   font-size: 0.85rem;
-  opaci
+  opacity: 0.75;
+}
