@@ -54,6 +54,8 @@ header strong {
 nav {
   display: flex;
   gap: 1.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
 nav a {
@@ -140,7 +142,59 @@ nav a:hover {
   margin-bottom: 0.5rem;
 }
 
-/* 6. Maquinaria, Trabajos y Footer */
+/* 6. Sección Cómo Trabajamos */
+.grid-pasos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.tarjeta-paso {
+  background-color: var(--blanco);
+  padding: 1.5rem;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+  text-align: center;
+}
+
+.numero-paso {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: var(--color-primario);
+  color: var(--blanco);
+  font-weight: 700;
+  font-size: 1.1rem;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+}
+
+.tarjeta-paso h3 {
+  color: var(--color-primario);
+  margin-bottom: 0.5rem;
+  font-size: 1.15rem;
+}
+
+.tarjeta-paso p {
+  font-size: 0.95rem;
+  color: #475569;
+}
+
+.banner-garantia {
+  background-color: #e0f2fe;
+  border-left: 4px solid var(--color-primario);
+  padding: 1.2rem 1.5rem;
+  border-radius: 8px;
+  text-align: center;
+  color: var(--color-primario);
+  font-size: 1.05rem;
+}
+
+/* 7. Maquinaria, Trabajos y Footer */
 #maquinaria,
 #trabajos {
   width: min(1100px, 90%);
@@ -172,7 +226,7 @@ footer a {
   opacity: 0.75;
 }
 
-/* 7. Adaptación rápida para celular */
+/* 8. Adaptación rápida para celular */
 @media (max-width: 600px) {
   header {
     flex-direction: column;
@@ -180,7 +234,7 @@ footer a {
   }
 }
 
-/* 8. Galería de Maquinaria */
+/* 9. Galería de Maquinaria */
 .grid-galeria {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -216,7 +270,7 @@ footer a {
   color: #475569;
 }
 
-/* 9. Grilla especial para videos verticales (Shorts) */
+/* 10. Grilla especial para videos verticales (Shorts) */
 .grid-videos {
   display: flex;
   justify-content: center;
@@ -241,7 +295,7 @@ footer a {
   display: block;
 }
 
-/* 10. Botón flotante de WhatsApp */
+/* 11. Botón flotante de WhatsApp */
 .btn-whatsapp {
   position: fixed;
   bottom: 24px;
