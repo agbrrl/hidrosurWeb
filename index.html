@@ -195,23 +195,12 @@
 
           <div class="campo">
             <label for="ubicacion">Ubicación / Zona o Localidad</label>
-            <input type="text" id="ubicacion" placeholder="Ej: La Floresta, Costa de Oro, Maldonado..." required>
-          </div>
-
-          <div class="campo">
-            <label for="tipo-pozo">Tipo de necesidad</label>
-            <select id="tipo-pozo" required>
-              <option value="Casa / Vivienda">Casa / Vivienda</option>
-              <option value="Chacra / Campo">Chacra / Campo</option>
-              <option value="Industria / Comercio">Industria / Comercio</option>
-              <option value="Limpieza / Mantenimiento">Limpieza / Mantenimiento de pozo</option>
-              <option value="Bomba / Trámite DINAGUA">Instalación de bomba o trámite DINAGUA</option>
-            </select>
+            <input type="text" id="ubicacion" placeholder="Ej: Minas, Costa de Oro, Maldonado..." required>
           </div>
 
           <div class="campo">
             <label for="detalle">Detalles adicionales (opcional)</label>
-            <textarea id="detalle" rows="3" placeholder="Ej: terreno con acceso para camión, uso para riego, etc."></textarea>
+            <textarea id="detalle" rows="3" placeholder="Ej: terreno con acceso para camión, etc."></textarea>
           </div>
 
           <button type="submit" class="btn-enviar-wpp">Enviar consulta por WhatsApp</button>
@@ -242,13 +231,11 @@
       e.preventDefault();
       const nombre = document.getElementById('nombre').value.trim();
       const ubicacion = document.getElementById('ubicacion').value.trim();
-      const tipo = document.getElementById('tipo-pozo').value;
       const detalle = document.getElementById('detalle').value.trim();
 
       let mensaje = `Hola Hidrosur Perforaciones, quiero solicitar una cotización.\n` +
                     `Nombre: ${nombre}\n` +
-                    `Ubicación: ${ubicacion}\n` +
-                    `Tipo: ${tipo}`;
+                    `Ubicación: ${ubicacion}`;
 
       if (detalle) {
         mensaje += `\nDetalles: ${detalle}`;
