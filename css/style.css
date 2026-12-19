@@ -315,3 +315,66 @@ footer a {
   background-color: #1ebc59;
   transform: translateY(-3px);
 }
+
+/* 12. Formulario de cotización rápida a WhatsApp */
+.form-cotizacion {
+  max-width: 560px;
+  margin: 0 auto;
+  background-color: var(--blanco);
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+}
+
+.campo {
+  margin-bottom: 1.2rem;
+  text-align: left;
+}
+
+.campo label {
+  display: block;
+  font-weight: 600;
+  color: var(--color-primario);
+  margin-bottom: 0.4rem;
+  font-size: 0.95rem;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  width: 100%;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  color: var(--color-texto);
+  background-color: #ffffff;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+  outline: none;
+  border-color: var(--color-secundario);
+  box-shadow: 0 0 0 3px rgba(0, 85, 204, 0.12);
+}
+
+.btn-enviar-wpp {
+  width: 100%;
+  background-color: #25d366;
+  color: #ffffff;
+  border: none;
+  padding: 0.95rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-enviar-wpp:hover {
+  background-color: #1ebc59;
+  transform: translateY(-2px);
+}
